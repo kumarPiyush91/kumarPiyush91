@@ -1,5 +1,5 @@
 ### ✍️ Author turned Frontend Devloper
-I have authored **10 self-help books** published globally on **Amazon KDP**.  
+I have authored **9 self-help books** published globally on **Amazon KDP**.  
 **Amazon Author Page:** [Piyush Kumar](https://www.amazon.com/author/kumar-piyush)  
 This journey has sharpened my ability to explain complex concepts...
 
